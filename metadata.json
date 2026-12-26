@@ -1,0 +1,6 @@
+{
+  "name": "SG Supermarket Discount Guide",
+  "description": "Standalone Singapore supermarket discount generator for Pioneer, Merdeka, Seniors 60+, and CHAS cardholders with stacking tips and a shareable WhatsApp message.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
